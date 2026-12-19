@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Transparent Money can and cannot do | Transparent Money</title>
+  <meta name="description" content="Eighty-one questions and answers from the forthcoming book Transparent Money, explaining the proposed architecture’s capabilities, limits and privacy safeguards.">
+  <link rel="canonical" href="https://transparentmoney.org/can-and-cannot-do.html">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .tm-subpage-nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; justify-content: center; margin: 1.25rem 0 0; }
+    .tm-subpage-nav a { text-decoration: underline; text-underline-offset: .15em; }
+    .tm-question-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 1.5rem 0; }
+    .tm-question-table th, .tm-question-table td { text-align: left; vertical-align: top; border-bottom: 1px solid rgba(120,120,120,.35); padding: .8rem .65rem; overflow-wrap: break-word; }
+    .tm-question-table th:last-child, .tm-question-table td:last-child { width: 4.5rem; text-align: center; }
+    .tm-question-table thead th { border-bottom: 2px solid currentColor; }
+    .tm-question-table tbody th { font-weight: normal; }
+    .tm-question-table .answer { font-weight: bold; }
+    .tm-book-summary h2:not(:first-child) { margin-top: 1.75rem; }
+    @media (max-width: 480px) {
+      .tm-question-table th, .tm-question-table td { padding: .65rem .35rem; }
+      .tm-question-table th:last-child, .tm-question-table td:last-child { width: 3.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="moral-tagline">What is taken from the public should not be hidden from the public.</p>
+        <h1>What Transparent Money can and cannot do</h1>
+        <p class="subtitle">Questions and answers from the forthcoming book by Gonzalo García-Atance Fatjó.</p>
+        <nav class="tm-subpage-nav" aria-label="Site navigation">
+          <a href="/">Home</a>
+          <a href="/book-summary.html">Summary of the forthcoming book</a>
+        </nav>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <article class="card">
+          <p>The following questions and short answers are intended to clarify what Transparent Money can and cannot do, avoiding common misunderstandings about its purpose, capabilities and privacy protections. This section can be read separately from the rest of the book.</p>
+          <p>Unless otherwise stated, the questions refer to information that any member of the public could obtain from Transparent Money alone, without privileged access or additional sources of information. The answers assume the implementation of the architecture and privacy safeguards described in this book. The geographical, temporal and economic resolution of private monetary flows may be limited to protect privacy.</p>
+          <p>Some answers require further explanation, which is provided throughout this book.</p>
+          <table class="tm-question-table" aria-label="Questions and answers about Transparent Money">
+            <thead>
+              <tr><th scope="col">Question</th><th scope="col">Answer</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Can I see what my town hall spent public money on this morning?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see what my neighbour spent their money on this morning?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I follow money as it moves between different government departments and public institutions?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I reconstruct the financial activities of a particular private individual?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I follow the movement of a particular digital cent throughout the economy?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I find out who currently owns that cent if it is held by a private individual or company?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I find out the tracking numbers of the cents in my own bank account?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I ask my bank to exchange the tracking numbers of the money I hold without changing its value?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Does exchanging tracking numbers destroy the recorded history of the money?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I verify that a payment I made has been recorded without knowing the tracking numbers of the cents involved?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see how much money all the restaurants in a large city received in digital payments during lunchtime each day?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see how much money all four restaurants in a small village received in digital payments over an entire month?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I find out which restaurant my neighbour visited last weekend?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I see how much my town hall paid in a restaurant for an official lunch?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see how much private companies paid for business lunches in the same restaurant?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I compare how much money people spend in supermarkets in different regions of the country?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I find out how many litres of milk were sold in those supermarkets?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I see how much my town hall paid for electricity for a specific municipal building last month, in how many payments, and the amount and date of each payment?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I compare how much a small town hall has paid in water bills this year with each of the previous three years?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I compare expenditure on salaries in the accounting departments of two town halls of similar size?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see how much my town hall spends on maintaining public parks and gardens?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see the individual payments made by my town hall to private companies for roadworks or cleaning services?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I identify the private companies receiving those payments from Transparent Money alone?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I reconstruct the subsequent private expenditure of a company from the tracking numbers of the money it received from a public institution?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I see how much public money different government departments have provided in grants or loans to different types of private companies?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I find out whether a private company receiving public money subsequently paid a private commission to a politician?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I see whether my town hall has received money through a new loan this morning and how much money it received?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I follow how that borrowed money moves through the public administration and how it is spent?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see how much my town hall pays in interest and loan repayments each year?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I read the full terms and conditions of those loans through Transparent Money?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I see how much a government department spends on public servants&#x27; salaries?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I follow how those public servants subsequently spend their salaries?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I see how much public money is spent on the remuneration of elected politicians?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I find out how much a politician earns from their private business activities?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I find out how much my neighbour earns?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I find out how much money my neighbour has in their bank account?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I find out how much a particular billionaire paid for their new mansion?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I see how much money is spent on residential property purchases in a particular region?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see how much money the state has received in VAT payments this morning?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I compare how much money the state collects through VAT, income tax, corporation tax, fuel duty and other taxes?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see how much VAT has been paid to the state by different types of businesses, such as supermarkets, restaurants or construction companies?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I compare the corporation tax collected from different economic sectors?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I compare the tax revenue collected from a particular economic sector in different regions of the country?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see how much money the state collects through employees&#x27; and employers&#x27; social security contributions?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see how much money has been collected through property transaction taxes this month compared with the same month last year?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I find out how much tax a particular private individual or privately owned company pays?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I examine how the contribution of different economic sectors to public revenue has changed over the last ten years?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I follow money collected through taxation as it moves between public institutions and is subsequently spent?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I establish from Transparent Money alone who ultimately bears the economic burden of a particular tax?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I compare spending in restaurants in two cities before deciding where to open a new business?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I examine how spending on groceries, clothing, transport or leisure has evolved in my region over the last five years?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I identify the other customers and suppliers of a private company with which I transact?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I use Transparent Money to discover how a supermarket subsequently spends the money I have paid to it?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can someone who has paid me money reliably follow my subsequent private spending?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can someone who knows my bank account number use Transparent Money to monitor my financial activity?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I see whether spending in a particular economic sector is increasing or decreasing without waiting for the publication of official monthly statistics?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I compare monetary flows into the construction sector in different regions before deciding where to expand my construction business?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see how much digital money has been created and extinguished across the participating banking system today?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I examine how the velocity of money changes over time?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Does Transparent Money give me access to the bank accounts of public institutions?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I calculate the net accumulation of money by a particular public institution over the last year by comparing its monetary inflows and outflows?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I find out how much money is held in the accounts of a particular private company?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I identify unexplained gaps or anomalies in the movement of public money?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see whether a public building that has been closed for several years is still generating expenditure on services such as electricity, water and cleaning?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I establish from Transparent Money alone whether a cleaning service paid for by a public institution has actually been delivered?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I compare how much different public hospitals pay for similar goods and services?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I establish whether the goods purchased by those hospitals are of satisfactory quality?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I identify suspicious patterns of public expenditure that justify further investigation?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I establish whether a public expenditure constitutes a criminal offence using Transparent Money alone?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I independently investigate public spending without having to request information from the public institution concerned?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I see when money moves from the banking system into physical cash or when cash is deposited back into the banking system?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I follow the movement of physical banknotes from one person to another?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can I see when a public institution withdraws money from its bank account in cash?</th><td class="answer">Yes</td></tr>
+              <tr><th scope="row">Can I follow the subsequent hand-to-hand movement of that cash?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Does Transparent Money require the abolition of cash?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can Transparent Money prevent me from making a payment?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can Transparent Money freeze my bank account?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can Transparent Money impose an expiry date on my money?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Can Transparent Money determine which goods or services I am allowed to purchase?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Does Transparent Money require the introduction of a central bank digital currency (CBDC)?</th><td class="answer">No</td></tr>
+              <tr><th scope="row">Does Transparent Money require the replacement of existing currencies or payment systems?</th><td class="answer">No</td></tr>
+            </tbody>
+          </table>
+          <p>A negative answer does not necessarily mean that the information cannot be obtained through other mechanisms. Transparent Money may reveal anomalies, relationships or circumstances that attract the attention of citizens, journalists, political opponents, auditors or investigators, who can then use other sources of information to establish facts that Transparent Money alone cannot reveal. Its purpose is not to replace existing mechanisms of investigation and accountability, but to provide society with a new and powerful source of information.</p>
+          <p>The inability to reconstruct the private financial activities of individuals and companies is not a shortcoming that future technological developments should overcome. It is a deliberate feature of Transparent Money and one of the fundamental objectives of its architecture.</p>
+          <p>Transparent Money is fully compatible with the continued use of physical cash. While withdrawals and deposits of cash are recorded, hand-to-hand cash transactions remain outside its scope. Public spending and tax collection, which are predominantly carried out through the banking system, can be made transparent without requiring any change to the way citizens use cash.</p>
+
+          <nav class="tm-subpage-nav" aria-label="Further reading">
+            <a href="/">Return to the homepage</a>
+            <a href="/book-summary.html">Read the summary of the forthcoming book</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>Transparent Money · Watching the State Without Watching the Citizen</p>
+    </div>
+  </footer>
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f0935cd1b47f458ba0637c653352cdf0"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>
